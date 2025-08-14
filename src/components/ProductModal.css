@@ -1,0 +1,110 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  animation: fadeIn 0.25s ease forwards;
+}
+
+/* Modal pop-in animation */
+.modal {
+  position: relative;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  max-width: 600px;
+  width: 100%;
+  color: #000;
+  transform: scale(0.9);
+  opacity: 0;
+  animation: popIn 0.25s ease forwards;
+}
+
+/* Keyframes */
+@keyframes fadeIn {
+  to {
+    background: rgba(0, 0, 0, 0.5);
+  }
+}
+
+@keyframes popIn {
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.modal-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.modal-content {
+  padding: 1.5rem;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.5;
+  color: #f2f2f2; /* richer black */
+  background: #333;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.modal-header h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0;
+  color: #f2f2f2;
+}
+
+.modal-content p {
+  font-size: 1rem;
+  color: #f2f2f2;
+  margin: 0.5rem 0 1rem;
+}
+
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  border: none;
+  background: transparent;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #555;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.modal-close:hover {
+  color: #000;
+  transform: rotate(90deg);
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #eee;
+}
+
+.modal-price {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #d6336c; /* premium accent color */
+}
+
+.modal-rating {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #f59e0b; /* warm gold for stars */
+}

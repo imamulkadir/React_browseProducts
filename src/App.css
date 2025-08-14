@@ -1,0 +1,29 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.container {
+  max-width: 1200px; /* increased for more cards per row */
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.product-header {
+  text-align: center;
+  font-size: 2.5rem;
+  background: thistle;
+  color: #333;
+  border-radius: 8px;
+  border-right: 4px solid yellowgreen;
+  border-left: 4px solid yellowgreen;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fill,
+    minmax(250px, 1fr)
+  ); /* slightly bigger cards */
+  gap: 1rem;
+  width: 100%;
+}
