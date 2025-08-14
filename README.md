@@ -1,12 +1,63 @@
-# React + Vite
+# React Browse Products
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive product browsing application built with React and Vite. Users can view a list of products fetched from a mock API and see detailed information in a modal upon selection.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Product Listing**: Displays a grid of product cards with essential details.
+- **Product Details Modal**: Opens a modal with more information when a product card is clicked.
+- **Responsive Design**: Layout adjusts for different screen sizes.
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React**: JavaScript library for building user interfaces.
+- **Vite**: Next-generation, fast build tool.
+- **CSS**: Styling for components.
+
+## Setup Instructions
+
+1. **Clone the repository**:
+
+   ```bash
+   git clone https://github.com/imamulkadir/React_browseProducts.git
+   cd React_browseProducts
+   ```
+
+2. **Install dependencies**:
+
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server**:
+
+   ```bash
+   npm run dev
+   ```
+
+   Open your browser and navigate to `http://localhost:5173` to view the application.
+
+## Folder Structure
+
+```
+React_browseProducts/
+├── public/
+│   └── index.html
+├── src/
+│   ├── components/
+│   │   ├── ProductCard.jsx
+│   │   └── ProductModal.jsx
+│   ├── data.js
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── styles/
+│       ├── App.css
+│       └── ProductCard.css
+├── .gitignore
+├── package.json
+└── README.md
+```
+
+## Contributing
+
+Feel free to fork the repository, make changes, and submit pull requests. Contributions are welcome!
